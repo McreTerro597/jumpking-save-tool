@@ -28,16 +28,6 @@ g++ -O3 -std=c++17 -mwindows -municode -static -s -o JumpKingSavePoint_native.ex
 
 The resulting executable is ~344 KB, statically linked, and depends only on standard Windows system DLLs.
 
-## How It Works
-
-Jump King is a .NET Framework game. The memory address of the player coordinate object changes on every launch, but its **lower 16 bits are always `0x2820`**. The tool:
-
-1. Scans the process's private memory for an authoritative coordinate anchor whose address ends in `0x2820`, holds a plausible value, and stays stable across consecutive reads
-2. Uses that value to locate all stable copies of the coordinate in memory
-3. F1 stores the coordinate; F2 writes it back to all copies for an instant teleport
-
-When the game restarts, the heap segment base changes, so the tool detects the new process and automatically re-locates the anchor — no manual address configuration needed.
-
 ## Note
 
 For single-player personal backup and convenience only. Please do not use it in online play or in ways that violate the game's terms of service.

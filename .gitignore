@@ -1,0 +1,22 @@
+# 运行时生成（含个人点位/本地路径）
+jumpking_exe_cfg.json
+jumpking_exe.log
+jumpking_trainer.json
+jumpking_checkpoint.pkl
+
+# 编译中间产物
+*.o
+*.obj
+build*/
+dist*/
+*.spec
+
+# 调试临时文件
+*.pkl
+*.log
+*.png
+__pycache__/
+_t.py
+
+# 软件
+*.exe

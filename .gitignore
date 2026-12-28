@@ -1,0 +1,10 @@
+# Runtime generated (contains personal checkpoints / local paths)
+jumpking_exe_cfg.json
+jumpking_exe.log
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+build*/
+dist*/
